@@ -1,0 +1,31 @@
+Rank,User_ID,Model,movieId,title,genres
+1,84975,Popularity,159817,Planet Earth (2006),Documentary
+2,84975,Popularity,858,"Godfather, The (1972)",Crime|Drama
+3,84975,Popularity,170705,Band of Brothers (2001),Action|Drama|War
+4,84975,Popularity,171011,Planet Earth II (2016),Documentary
+5,84975,Popularity,1203,12 Angry Men (1957),Drama
+6,84975,Popularity,202439,Parasite (2019),Comedy|Drama
+7,84975,Popularity,912,Casablanca (1942),Drama|Romance
+8,84975,Popularity,908,North by Northwest (1959),Action|Adventure|Mystery|Romance|Thriller
+9,84975,Popularity,904,Rear Window (1954),Mystery|Thriller
+10,84975,Popularity,58559,"Dark Knight, The (2008)",Action|Crime|Drama|IMAX
+1,84975,KNN,1089,Reservoir Dogs (1992),Crime|Mystery|Thriller
+2,84975,KNN,858,"Godfather, The (1972)",Crime|Drama
+3,84975,KNN,1213,Goodfellas (1990),Crime|Drama
+4,84975,KNN,7153,"Lord of the Rings: The Return of the King, The (2003)",Action|Adventure|Drama|Fantasy
+5,84975,KNN,6377,Finding Nemo (2003),Adventure|Animation|Children|Comedy
+6,84975,KNN,6539,Pirates of the Caribbean: The Curse of the Black Pearl (2003),Action|Adventure|Comedy|Fantasy
+7,84975,KNN,33794,Batman Begins (2005),Action|Crime|IMAX
+8,84975,KNN,79132,Inception (2010),Action|Crime|Drama|Mystery|Sci-Fi|Thriller|IMAX
+9,84975,KNN,5952,"Lord of the Rings: The Two Towers, The (2002)",Adventure|Fantasy
+10,84975,KNN,4886,"Monsters, Inc. (2001)",Adventure|Animation|Children|Comedy|Fantasy
+1,84975,ALS,3000,Princess Mononoke (Mononoke-hime) (1997),Action|Adventure|Animation|Drama|Fantasy
+2,84975,ALS,1203,12 Angry Men (1957),Drama
+3,84975,ALS,608,Fargo (1996),Comedy|Crime|Drama|Thriller
+4,84975,ALS,44555,"Lives of Others, The (Das leben der Anderen) (2006)",Drama|Romance|Thriller
+5,84975,ALS,858,"Godfather, The (1972)",Crime|Drama
+6,84975,ALS,79132,Inception (2010),Action|Crime|Drama|Mystery|Sci-Fi|Thriller|IMAX
+7,84975,ALS,68157,Inglourious Basterds (2009),Action|Drama|War
+8,84975,ALS,78499,Toy Story 3 (2010),Adventure|Animation|Children|Comedy|Fantasy|IMAX
+9,84975,ALS,3949,Requiem for a Dream (2000),Drama
+10,84975,ALS,92259,Intouchables (2011),Comedy|Drama
